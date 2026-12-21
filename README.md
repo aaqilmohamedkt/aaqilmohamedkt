@@ -6,7 +6,7 @@
 
 ### Web developer · Open-source contributor · Building Claude Limit Saver
 
-*Privacy-first tools, built after dark.* 🐦‍⬛
+*A little Damon energy, a lot of code — privacy-first tools, built after dark, with a smirk.* 🐦‍⬛🖤
 
 [![Claude Limit Saver](https://img.shields.io/badge/Claude%20Limit%20Saver-Rust%20CLI-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/aaqilmohamedkt/claude-limit-saver)
 [![crates.io](https://img.shields.io/crates/v/claude-limit-saver?style=for-the-badge&color=111111&label=crates.io)](https://crates.io/crates/claude-limit-saver)
@@ -20,7 +20,7 @@
 
 ---
 
-## Featured projects
+## Featured projects, after dark 🖤
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@
 
 ---
 
-## Open-source highlights
+## Open-source highlights, with a smirk
 
 **Merged contributions**
 
@@ -53,7 +53,7 @@
 
 ---
 
-## Stack
+## Stack — no daylight required
 
 <div align="center">
 
@@ -68,14 +68,14 @@
 
 ---
 
-## Currently
+## Currently plotting
 
-- Building **Claude Limit Saver** and shipping it in the open
+- Building **Claude Limit Saver** and shipping it in the open — immortality not included, good tooling is
 - Contributing to open-source projects, one careful PR at a time
 - Code by day, bourbon-dark themes by night 🥃
 
 <div align="center">
 
-<sub>Thanks for stopping by — the crow watches over the commits.</sub>
+<sub>Well, hello there. Thanks for stopping by — try not to get bitten by a bug. 🖤</sub>
 
 </div>
