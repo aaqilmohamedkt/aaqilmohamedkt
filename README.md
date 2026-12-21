@@ -80,3 +80,4 @@
 
 </div>
 <!-- Profile README maintained by Aaqil Mohamed: Rust and TypeScript projects. -->
+<!-- Thanks to collaborators and reviewers who help improve these projects. -->
