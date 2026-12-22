@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Dark crow and bourbon aesthetic banner" width="640" />
+<img src="assets/neon-night.svg" alt="Neon moon, twinkling stars and crows flying across a black night sky with a glowing name" width="880" />
 
 # Aaqil Mohamed
 
@@ -56,7 +56,11 @@
 
 </div>
 
----
+<div align="center">
+
+<img src="assets/neon-divider.svg" alt="Animated neon divider with a crow" width="880" />
+
+</div>
 
 ## Open-source highlights, with a smirk
 
@@ -94,7 +98,11 @@
 
 </div>
 
----
+<div align="center">
+
+<img src="assets/neon-divider.svg" alt="Animated neon divider with a crow" width="880" />
+
+</div>
 
 ## After dark, in numbers 🐦‍⬛
 
@@ -131,4 +139,4 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=110&section=footer" alt="Black wave footer" width="100%" />
 
-<!-- Profile README for Aaqil Mohamed — black Damon theme, animated crow after dark. Banner: assets/banner.jpg · Crow: assets/animated-crow.svg · Snake: .github/workflows/snake.yml -->
+<!-- Profile README for Aaqil Mohamed — black Damon theme, animated crow after dark. Neon: assets/neon-night.svg · Divider: assets/neon-divider.svg · Crow: assets/animated-crow.svg · Snake: .github/workflows/snake.yml -->
