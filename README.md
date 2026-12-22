@@ -1,5 +1,6 @@
 <div align="center">
 <img src="assets/banner.jpg" alt="Damon aesthetic banner" width="880" />
+<img src="assets/mystic-falls-dark.svg" alt="Mystic Falls after dark — blood moon, gothic mansion, crows" width="880" />
   
 
 # Aaqil Mohamed
