@@ -22,6 +22,9 @@
 [![GitHub followers](https://img.shields.io/github/followers/aaqilmohamedkt?style=for-the-badge&color=111111&label=Followers&logo=github)](https://github.com/aaqilmohamedkt)
 ![Profile views](https://komarev.com/ghpvc/?username=aaqilmohamedkt&label=PROFILE%20VIEWS&color=000000&style=for-the-badge)
 
+[![X](https://img.shields.io/badge/X-%40aaqilkt-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/aaqilkt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaqil%20Mohamed-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/aaqil-mohamed-6526a7414/)
+
 <img src="assets/animated-crow.svg" alt="Crows flying across a black night sky, after dark" width="880" />
 
 </div>
@@ -113,6 +116,10 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaqilmohamedkt&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=d4d4d4" alt="Most used languages" height="170" />
 
 <img src="https://streak-stats.demolab.com/?user=aaqilmohamedkt&theme=dark&hide_border=true&background=000000&border=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4d4d4&sideLabels=d4d4d4&dates=a3a3a3" alt="GitHub contribution streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=aaqilmohamedkt&theme=darkhub&no-frame=true&no-bg=true&column=4" alt="GitHub trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaqilmohamedkt&theme=github-compact&bg_color=000000&color=e879f9&line=7c3aed&point=22d3ee&area=true&hide_border=true" alt="GitHub activity graph" width="880" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaqilmohamedkt/aaqilmohamedkt/output/github-snake-dark.svg" />
