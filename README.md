@@ -1,7 +1,6 @@
 <div align="center">
 <img src="assets/banner.jpg" alt="Damon aesthetic banner" width="880" />
   
-<img src="assets/gemini-neon.svg" alt="Neon moon, twinkling stars and crows flying across a black night sky with a glowing name" width="880" />
 
 # Aaqil Mohamed
 
