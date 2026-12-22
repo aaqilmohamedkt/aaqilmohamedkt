@@ -117,9 +117,9 @@
 
 <img src="https://streak-stats.demolab.com/?user=aaqilmohamedkt&theme=dark&hide_border=true&background=000000&border=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4d4d4&sideLabels=d4d4d4&dates=a3a3a3" alt="GitHub contribution streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=aaqilmohamedkt&theme=darkhub&no-frame=true&no-bg=true&column=4" alt="GitHub trophies" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaqilmohamedkt&theme=github-compact&bg_color=000000&color=e879f9&line=7c3aed&point=22d3ee&area=true&hide_border=true" alt="GitHub activity graph" width="880" />
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaqilmohamedkt/aaqilmohamedkt/output/github-snake-dark.svg" />
