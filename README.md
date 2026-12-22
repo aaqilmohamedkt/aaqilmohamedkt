@@ -4,9 +4,9 @@
 
 # Aaqil Mohamed
 
-### Web developer · Open-source contributor · Building Claude Limit Saver
+### Web developer · Open-source contributor · Building Claude Limit Saver + CrowVector
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=F5F5F5&background=000000&center=true&vCenter=true&width=760&height=90&lines=A+little+Damon+energy%2C+a+lot+of+code;Building+Claude+Limit+Saver;Open-source%2C+after+dark" alt="A little Damon energy, a lot of code — Building Claude Limit Saver — Open-source, after dark" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=F5F5F5&background=000000&center=true&vCenter=true&width=760&height=90&lines=A+little+Damon+energy%2C+a+lot+of+code;Building+Claude+Limit+Saver;Building+CrowVector+%E2%80%94+HNSW+in+pure+Rust;Open-source%2C+after+dark" alt="A little Damon energy, a lot of code — Building Claude Limit Saver — Building CrowVector — HNSW in pure Rust — Open-source, after dark" width="760" />
 
 *A little Damon energy, a lot of code — privacy-first tools, built after dark, with a smirk.* 🐦‍⬛🖤
 
@@ -14,6 +14,8 @@
 [![crates.io](https://img.shields.io/crates/v/claude-limit-saver?style=for-the-badge&color=111111&label=crates.io)](https://crates.io/crates/claude-limit-saver)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Claude%20Limit%20Saver-000000?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/claude-limit-saver)
 [![LibHunt](https://img.shields.io/badge/LibHunt-Claude%20Limit%20Saver-222222?style=for-the-badge)](https://www.libhunt.com/r/claude-limit-saver)
+[![CrowVector](https://img.shields.io/badge/CrowVector-Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/aaqilmohamedkt/crowvector)
+[![LibHunt](https://img.shields.io/badge/LibHunt-CrowVector-222222?style=for-the-badge)](https://www.libhunt.com/r/crowvector)
 
 [![FollowBack Checker](https://img.shields.io/badge/FollowBack%20Checker-live%20demo-000000?style=for-the-badge&logo=github&logoColor=white)](https://aaqilmohamedkt.github.io/followback-checker/)
 [![GitHub followers](https://img.shields.io/github/followers/aaqilmohamedkt?style=for-the-badge&color=111111&label=Followers&logo=github)](https://github.com/aaqilmohamedkt)
@@ -30,11 +32,13 @@
 | Project | What it does | Links |
 | :--- | :--- | :--- |
 | **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** | A zero-dependency **Rust CLI** to make your Claude usage limit last longer — compress prompts, estimate tokens, and summarize long chats locally. | [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [crates.io](https://crates.io/crates/claude-limit-saver) · [Product Hunt](https://www.producthunt.com/products/claude-limit-saver) · [LibHunt](https://www.libhunt.com/r/claude-limit-saver) |
+| **[CrowVector](https://github.com/aaqilmohamedkt/crowvector)** | Pure-Rust, zero-dependency HNSW vector search engine — 44.9× faster than brute force at 0.995 recall@10. | [GitHub](https://github.com/aaqilmohamedkt/crowvector) · [LibHunt](https://www.libhunt.com/r/crowvector) |
 | **[FollowBack Checker](https://github.com/aaqilmohamedkt/followback-checker)** | See who doesn't follow you back on Instagram — privately, from your official data export. **No login, no upload.** | [GitHub](https://github.com/aaqilmohamedkt/followback-checker) · [Live demo](https://aaqilmohamedkt.github.io/followback-checker/) |
 
 <div align="center">
 
 ![Claude Limit Saver stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=flat-square&color=000000&label=claude-limit-saver%20stars&logo=github)
+![CrowVector stars](https://img.shields.io/github/stars/aaqilmohamedkt/crowvector?style=flat-square&color=222222&label=crowvector%20stars&logo=github)
 ![FollowBack Checker stars](https://img.shields.io/github/stars/aaqilmohamedkt/followback-checker?style=flat-square&color=333333&label=followback-checker%20stars&logo=github)
 ![crates.io downloads](https://img.shields.io/crates/d/claude-limit-saver?style=flat-square&color=111111&label=crates.io%20downloads)
 
@@ -64,9 +68,11 @@
 **Open pull requests**
 
 - [denoland/deno](https://github.com/denoland/deno) — [#37403](https://github.com/denoland/deno/pull/37403)
-- [outline/outline](https://github.com/outline/outline) — [#3012](https://github.com/outline/outline/pull/3012)
+- [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) — [#3012](https://github.com/OutlineFoundation/outline-apps/pull/3012)
 - [angular/components](https://github.com/angular/components) — [#34306](https://github.com/angular/components/pull/34306)
-- [QuantEcon/lecture-python.myst](https://github.com/QuantEcon/lecture-python.myst) — [#1016](https://github.com/QuantEcon/lecture-python.myst/pull/1016)
+- [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) — [#1016](https://github.com/QuantEcon/QuantEcon.py/pull/1016)
+- [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) — [#7002](https://github.com/hedgedoc/hedgedoc/pull/7002)
+- [code-charity/youtube](https://github.com/code-charity/youtube) — [#4583](https://github.com/code-charity/youtube/pull/4583)
 
 ---
 
