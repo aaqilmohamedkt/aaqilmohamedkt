@@ -1,29 +1,22 @@
 <div align="center">
-<img src="assets/banner.jpg" alt="Damon aesthetic banner" width="880" />
+
+<img src="assets/banner.jpg" alt="Damon Salvatore dark aesthetic banner" width="880" />
 <img src="assets/mystic-falls-dark.svg" alt="Mystic Falls after dark — blood moon, gothic mansion, crows" width="880" />
-  
 
-# Aaqil Mohamed
+# Aaqil Mohamed 🐦‍⬛
 
-### Web developer · Open-source contributor · Building Claude Limit Saver + CrowVector
+### Web Developer · Open-Source Contributor · Building AI & Developer Tools
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=F5F5F5&background=000000&center=true&vCenter=true&width=760&height=90&lines=A+little+Damon+energy%2C+a+lot+of+code;Building+Claude+Limit+Saver;Building+CrowVector+%E2%80%94+HNSW+in+pure+Rust;Open-source%2C+after+dark" alt="A little Damon energy, a lot of code — Building Claude Limit Saver — Building CrowVector — HNSW in pure Rust — Open-source, after dark" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=F5F5F5&background=00000000&center=true&vCenter=true&width=820&height=90&lines=102+merged+PRs+in+other+people%27s+repos;A+little+Damon+energy%2C+a+lot+of+code;Building+Claude+Limit+Saver+%2B+CrowVector;Open-source%2C+after+dark" alt="102 merged PRs in other people's repos — A little Damon energy, a lot of code — Building Claude Limit Saver + CrowVector — Open-source, after dark" width="820" />
 
-*A little Damon energy, a lot of code — privacy-first tools, built after dark, with a smirk.* 🐦‍⬛🖤
+*Privacy-first tools, built after dark, with a smirk.* 🖤
 
-[![Claude Limit Saver](https://img.shields.io/badge/Claude%20Limit%20Saver-Rust%20CLI-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/aaqilmohamedkt/claude-limit-saver)
-[![crates.io](https://img.shields.io/crates/v/claude-limit-saver?style=for-the-badge&color=111111&label=crates.io)](https://crates.io/crates/claude-limit-saver)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Claude%20Limit%20Saver-000000?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/claude-limit-saver)
-[![LibHunt](https://img.shields.io/badge/LibHunt-Claude%20Limit%20Saver-222222?style=for-the-badge)](https://www.libhunt.com/r/claude-limit-saver)
-[![CrowVector](https://img.shields.io/badge/CrowVector-Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/aaqilmohamedkt/crowvector)
-[![LibHunt](https://img.shields.io/badge/LibHunt-CrowVector-222222?style=for-the-badge)](https://www.libhunt.com/r/crowvector)
-
-[![FollowBack Checker](https://img.shields.io/badge/FollowBack%20Checker-live%20demo-000000?style=for-the-badge&logo=github&logoColor=white)](https://aaqilmohamedkt.github.io/followback-checker/)
+[![102 Merged PRs](https://img.shields.io/badge/102_Merged_Prs-in_other_people%27s_repos-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aaaqilmohamedkt+is%3Amerged+-user%3Aaaqilmohamedkt&type=pullrequests)
+[![Founder Page](https://img.shields.io/badge/Founder_Page-visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aaqil-mohamed-founder-kmb8ja.freebuff.site/)
+[![X](https://img.shields.io/badge/X-%40aaqilkt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aaqilkt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaqil_Mohamed-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaqil-mohamed-6526a7414)
 [![GitHub followers](https://img.shields.io/github/followers/aaqilmohamedkt?style=for-the-badge&color=111111&label=Followers&logo=github)](https://github.com/aaqilmohamedkt)
 ![Profile views](https://komarev.com/ghpvc/?username=aaqilmohamedkt&label=PROFILE%20VIEWS&color=000000&style=for-the-badge)
-
-[![X](https://img.shields.io/badge/X-%40aaqilkt-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/aaqilkt)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaqil%20Mohamed-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/aaqil-mohamed-6526a7414/)
 
 <img src="assets/animated-crow.svg" alt="Crows flying across a black night sky, after dark" width="880" />
 
@@ -31,120 +24,107 @@
 
 ---
 
-## Featured projects, after dark 🖤
+## 🦇 About
 
-| Project | What it does | Links |
-| :--- | :--- | :--- |
-| **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** | A zero-dependency **Rust CLI** to make your Claude usage limit last longer — compress prompts, estimate tokens, and summarize long chats locally. | [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [crates.io](https://crates.io/crates/claude-limit-saver) · [Product Hunt](https://www.producthunt.com/products/claude-limit-saver) · [LibHunt](https://www.libhunt.com/r/claude-limit-saver) |
-| **[CrowVector](https://github.com/aaqilmohamedkt/crowvector)** | Pure-Rust, zero-dependency HNSW vector search engine — 44.9× faster than brute force at 0.995 recall@10. | [GitHub](https://github.com/aaqilmohamedkt/crowvector) · [LibHunt](https://www.libhunt.com/r/crowvector) |
-| **[FollowBack Checker](https://github.com/aaqilmohamedkt/followback-checker)** | See who doesn't follow you back on Instagram — privately, from your official data export. **No login, no upload.** | [GitHub](https://github.com/aaqilmohamedkt/followback-checker) · [Live demo](https://aaqilmohamedkt.github.io/followback-checker/) |
+I'm **Aaqil Mohamed**, a web developer from **Kerala, India**, building AI products, developer tools and privacy-first utilities — mostly in **Rust, Python, TypeScript and JavaScript**. I ship small, sharp tools, contribute upstream where I find real bugs, and keep everything readable after dark.
 
-<div align="center">
-
-![Claude Limit Saver stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=flat-square&color=000000&label=claude-limit-saver%20stars&logo=github)
-![CrowVector stars](https://img.shields.io/github/stars/aaqilmohamedkt/crowvector?style=flat-square&color=222222&label=crowvector%20stars&logo=github)
-![FollowBack Checker stars](https://img.shields.io/github/stars/aaqilmohamedkt/followback-checker?style=flat-square&color=333333&label=followback-checker%20stars&logo=github)
-![crates.io downloads](https://img.shields.io/crates/d/claude-limit-saver?style=flat-square&color=111111&label=crates.io%20downloads)
-
-</div>
-
-### 🐦‍⬛ Spotlight — Claude Limit Saver, in the terminal
-
-<div align="center">
-
-<a href="https://github.com/aaqilmohamedkt/claude-limit-saver">
-  <img src="https://raw.githubusercontent.com/aaqilmohamedkt/claude-limit-saver/main/assets/clsaver-terminal-preview.png" alt="Claude Limit Saver terminal preview — clsaver compressing a prompt and reporting tokens saved" width="760" />
-</a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2400&pause=1000&color=F5F5F5&background=000000&center=true&vCenter=true&width=640&height=70&lines=%24+cargo+install+claude-limit-saver;%24+clsaver+analyze+prompt.txt" alt="cargo install claude-limit-saver, then clsaver analyze prompt.txt" width="640" />
-
-</div>
-
-<div align="center">
-
-<img src="assets/neon-divider.svg" alt="Animated neon divider with a crow" width="880" />
-
-</div>
-
-## Open-source highlights, with a smirk
-
-**Merged contributions**
-
-- [snap-validate](https://github.com/aniru-dh21/snap-validate) — [#156](https://github.com/aniru-dh21/snap-validate/pull/156), [#157](https://github.com/aniru-dh21/snap-validate/pull/157), [#158](https://github.com/aniru-dh21/snap-validate/pull/158)
-- [mirabase](https://github.com/mirabase/mirabase) — [#300](https://github.com/mirabase/mirabase/pull/300), [#305](https://github.com/mirabase/mirabase/pull/305)
-
-**Open pull requests**
-
-- [denoland/deno](https://github.com/denoland/deno) — [#37403](https://github.com/denoland/deno/pull/37403)
-- [OutlineFoundation/outline-apps](https://github.com/OutlineFoundation/outline-apps) — [#3012](https://github.com/OutlineFoundation/outline-apps/pull/3012)
-- [angular/components](https://github.com/angular/components) — [#34306](https://github.com/angular/components/pull/34306)
-- [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) — [#1016](https://github.com/QuantEcon/QuantEcon.py/pull/1016)
-- [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) — [#7002](https://github.com/hedgedoc/hedgedoc/pull/7002)
-- [code-charity/youtube](https://github.com/code-charity/youtube) — [#4583](https://github.com/code-charity/youtube/pull/4583)
+- 🔭 Building **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** and **[CrowVector](https://github.com/aaqilmohamedkt/crowvector)**
+- 🌐 Founder page: **[aaqil-mohamed-founder-kmb8ja.freebuff.site](https://aaqil-mohamed-founder-kmb8ja.freebuff.site/)**
+- 📍 Kerala, India · 🐦‍⬛ Mystic Falls energy, professional output
 
 ---
 
-## Stack — no daylight required
+## 🏆 Open Source — 102 Merged Contribution PRs
+
+<div align="center">
+
+### `102` merged pull requests in other people's repositories
+#### `106` total merged PRs · verified 2026-12-26
+
+**[▶ See the proof on GitHub Search](https://github.com/search?q=is%3Apr+author%3Aaaqilmohamedkt+is%3Amerged+-user%3Aaaqilmohamedkt&type=pullrequests)**
+
+</div>
+
+Merged contributions include work in:
+
+| Project | Contribution area |
+| :--- | :--- |
+| **[angular/components](https://github.com/angular/components)** | Angular Material / CDK components |
+| **[python-pillow/Pillow](https://github.com/python-pillow/Pillow)** | Python imaging library |
+| **[neo-project/neo](https://github.com/neo-project/neo)** | NEO blockchain core |
+| **[react-bootstrap/react-bootstrap](https://github.com/react-bootstrap/react-bootstrap)** | React + Bootstrap components |
+| **[python-jsonschema/jsonschema](https://github.com/python-jsonschema/jsonschema)** | JSON Schema validation |
+| **[rust-lang/rustlings](https://github.com/rust-lang/rustlings)** | Rust learning exercises |
+| **[sveltejs/svelte](https://github.com/sveltejs/svelte)** | Svelte framework |
+
+> Every count above is checkable from the linked GitHub search — no inflated numbers, just merged work.
+
+---
+
+## 🖤 All Works / Projects
+
+| Project | What it is | Link |
+| :--- | :--- | :--- |
+| **Claude Limit Saver** | Zero-dependency Rust CLI that helps you stay within Claude usage limits. `cargo install claude-limit-saver` | [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [crates.io](https://crates.io/crates/claude-limit-saver) |
+| **CrowVector** | Pure-Rust, zero-dependency HNSW vector search | [GitHub](https://github.com/aaqilmohamedkt/crowvector) |
+| **FollowBack Checker** | See who doesn't follow you back — processed locally, no upload | [GitHub](https://github.com/aaqilmohamedkt/followback-checker) |
+| **Free Models Universe** | Explore free AI models in one place | [Live site](https://free-models-universe-sm9b15.freebuff.site) |
+| **Founder Page** | My founder / portfolio page | [Live site](https://aaqil-mohamed-founder-kmb8ja.freebuff.site/) |
+| **Aaqil AI Dashboard** | Personal AI dashboard | [Live site](https://aaqil-ai-v9jwz5.freebuff.site) |
+| **Menu Scanner** | Scan and explore restaurant menus | [Live site](https://menu-scanner-k2dexx.freebuff.site) |
+| **Movie Tinder** | Swipe to pick a movie | [Live site](https://movie-tinder-hhx290.freebuff.site) |
+| **BFF Side Quest** | Side-quest fun for best friends | [Live site](https://bff-side-quest-v37qpk.freebuff.site) |
+| **BFF Newsletter** | Newsletter for BFFs | [Live site](https://bff-newsletter-ji0ked.freebuff.site) |
+| **BazaarKart** | Meesho storefront project | — |
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-111111?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-222222?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-333333?style=for-the-badge&logo=css3&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-000000?style=for-the-badge&logo=svelte&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
-
-</div>
-
-<div align="center">
-
-<img src="assets/neon-divider.svg" alt="Animated neon divider with a crow" width="880" />
-
-</div>
-
-## After dark, in numbers 🐦‍⬛
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aaqilmohamedkt&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=d4d4d4&icon_color=ffffff" alt="Aaqil Mohamed's GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaqilmohamedkt&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=d4d4d4" alt="Most used languages" height="170" />
-
-<img src="https://streak-stats.demolab.com/?user=aaqilmohamedkt&theme=dark&hide_border=true&background=000000&border=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4d4d4&sideLabels=d4d4d4&dates=a3a3a3" alt="GitHub contribution streak" />
-
-
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaqilmohamedkt/aaqilmohamedkt/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaqilmohamedkt/aaqilmohamedkt/output/github-snake.svg" />
-  <img alt="Contribution snake animation eating the contribution graph" src="https://raw.githubusercontent.com/aaqilmohamedkt/aaqilmohamedkt/output/github-snake.svg" />
-</picture>
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 
 ---
 
-## Currently plotting 🐦‍⬛
-
-- Making **Claude Limit Saver** sharper — smarter compression, clearer token math, zero bloat.
-- Contributing where the code is interesting and the review is honest.
-- Shipping small, privacy-first tools that respect your data and your time.
+## 📊 GitHub Stats
 
 <div align="center">
 
-*"Hello, brother."* — now hand me the keyboard. 🖤
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaqilmohamedkt&theme=tokyonight" alt="GitHub profile summary" />
 
-**[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** · **[FollowBack Checker](https://aaqilmohamedkt.github.io/followback-checker/)** · **[crates.io](https://crates.io/crates/claude-limit-saver)**
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aaqilmohamedkt&theme=tokyonight" alt="Top languages by commit" />
+<img src="https://streak-stats.demolab.com?user=aaqilmohamedkt&theme=dark&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=110&section=footer" alt="Black wave footer" width="100%" />
+---
 
-<!-- Profile README for Aaqil Mohamed — black Damon theme, animated crow after dark. Neon: assets/neon-night.svg · Divider: assets/neon-divider.svg · Crow: assets/animated-crow.svg · Snake: .github/workflows/snake.yml -->
+## 🌙 Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-aaqilmohamedkt-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aaqilmohamedkt)
+[![X](https://img.shields.io/badge/X-%40aaqilkt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aaqilkt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaqil_Mohamed-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaqil-mohamed-6526a7414)
+[![Website](https://img.shields.io/badge/Website-Founder_Page-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aaqil-mohamed-founder-kmb8ja.freebuff.site/)
+
+*“Hello, brother.” — now let's ship something.* 🐦‍⬛
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8B0000&height=120&section=footer" alt="Dark red wave footer" width="880" />
+
+</div>
